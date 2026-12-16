@@ -41,8 +41,8 @@ a { color: var(--accent); }
 .name-en { display: block; margin-top: .3rem; font-family: var(--font-mono); font-size: .32em; color: var(--muted); font-weight: 400; letter-spacing: .15em; }
 .role {
   display: inline-block; margin: 1.1rem 0 .8rem;
-  padding: .3rem .85rem; border: 1px solid var(--accent-line); border-radius: 10px;
-  color: var(--accent); background: var(--accent-soft); font-weight: 600; font-size: .85rem; line-height: 1.5;
+  padding: .28rem .8rem; border: 1px solid var(--accent-line); border-radius: 10px;
+  color: var(--accent); background: var(--accent-soft); font-weight: 600; font-size: .78rem; line-height: 1.5;
 }
 .nowrap { display: inline-block; white-space: nowrap; }
 .pitch { max-width: 34em; color: var(--text); font-size: 1.05rem; }
