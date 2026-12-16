@@ -28,22 +28,23 @@ a { color: var(--accent); }
 
 /* ===== Hero (2 columns) ===== */
 .hero {
-  padding: 5rem 1.5rem;
+  padding: 3.5rem 1.5rem;
   background: linear-gradient(180deg, #FFFFFF, var(--bg));
   border-bottom: 1px solid var(--line);
 }
 .hero-inner {
   max-width: 1000px; margin: 0 auto;
-  display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center;
+  display: grid; grid-template-columns: 1.2fr 1fr; gap: 2.5rem; align-items: center;
 }
-.eyebrow { font-family: var(--font-mono); color: var(--accent); letter-spacing: .3em; font-size: .8rem; font-weight: 500; margin-bottom: 1rem; }
+.eyebrow { font-family: var(--font-mono); color: var(--accent); letter-spacing: .3em; font-size: .8rem; font-weight: 500; margin-bottom: .8rem; }
 .name { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.25; letter-spacing: -.01em; }
 .name-en { display: block; margin-top: .3rem; font-family: var(--font-mono); font-size: .32em; color: var(--muted); font-weight: 400; letter-spacing: .15em; }
 .role {
-  display: inline-block; margin: 1.4rem 0 .9rem;
-  padding: .35rem 1rem; border: 1px solid var(--accent-line); border-radius: 10px;
-  color: var(--accent); background: var(--accent-soft); font-weight: 600; font-size: .9rem; line-height: 1.5;
+  display: inline-block; margin: 1.1rem 0 .8rem;
+  padding: .3rem .85rem; border: 1px solid var(--accent-line); border-radius: 10px;
+  color: var(--accent); background: var(--accent-soft); font-weight: 600; font-size: .85rem; line-height: 1.5;
 }
+.nowrap { display: inline-block; white-space: nowrap; }
 .pitch { max-width: 34em; color: var(--text); font-size: 1.05rem; }
 .links { display: flex; gap: .8rem; margin-top: 1.8rem; flex-wrap: wrap; align-items: center; }
 .hero-cta {
@@ -258,26 +259,26 @@ kbd {
   color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-line);
 }
 
-/* ===== ABOUT / Favorites ===== */
-.about-card {
-  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
-  padding: .4rem 1.6rem; box-shadow: var(--shadow);
+/* ===== Hero compact ABOUT box ===== */
+.hero-about {
+  margin-top: 1.25rem;
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: .35rem 1.1rem; box-shadow: var(--shadow);
 }
 .about-list { margin: 0; }
 .about-item {
-  display: grid; grid-template-columns: 160px 1fr; gap: 1rem; align-items: baseline;
-  padding: 1rem 0; border-top: 1px solid var(--line);
+  display: grid; grid-template-columns: 96px 1fr; gap: .6rem; align-items: baseline;
+  padding: .42rem 0; border-top: 1px solid var(--line); line-height: 1.5;
 }
 .about-item:first-child { border-top: 0; }
 .about-item dt {
-  font-size: .88rem; font-weight: 700; color: var(--accent);
-  display: flex; align-items: center; gap: .5rem;
+  font-size: .78rem; font-weight: 700; color: var(--accent); white-space: nowrap;
+  display: flex; align-items: center; gap: .4rem;
 }
-.about-item dt::before { content: ""; width: 3px; height: 1em; background: var(--accent); border-radius: 2px; }
-.about-item dd { margin: 0; font-size: .96rem; color: var(--heading); font-weight: 500; }
-@media (max-width: 600px) {
-  .about-card { padding: .4rem 1.2rem; }
-  .about-item { grid-template-columns: 1fr; gap: .3rem; }
+.about-item dt::before { content: ""; width: 3px; height: .95em; background: var(--accent); border-radius: 2px; }
+.about-item dd { margin: 0; font-size: .82rem; color: var(--text); font-weight: 500; }
+@media (max-width: 520px) {
+  .about-item { grid-template-columns: 1fr; gap: .15rem; }
 }
 
 .footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 4rem 1rem 2rem; font-family: var(--font-mono); }
